@@ -142,7 +142,8 @@ export const recognition = [
   { title: 'PyTorch Ambassador · Campus Labs Lead', detail: 'PyTorch Philippines at FEU Tech', when: 'Jun 2026 — Present' },
   { title: 'Website Developer', detail: 'PyTorch Philippines — 125 of 181 commits to pytorchph.github.io', when: 'Sep 2026 — Present' },
   { title: 'Agora Voice First Hackathon', detail: 'Semi-finalist with GabayBigkas', when: 'Oct 2026' },
-  { title: 'MATH COUNT 2024 (MTAP-TL)', detail: 'Finalist · 2nd Place, FEU Institute of Technology', when: '2024' },
+  { title: 'iTAMATHraw 2026 Quiz Bee', detail: '2nd Place (team JUSKOPOW) · FEU Institute of Technology', when: 'Jun 2026', url: 'https://www.facebook.com/share/1Ct58rhsN6/' },
+  { title: 'MATH COUNT 2024 (MTAP-TL)', detail: 'Finalist', when: '2024' },
 ];
 
 export const certifications = [

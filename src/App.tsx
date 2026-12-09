@@ -232,7 +232,13 @@ export default function App() {
                 {recognition.map((r) => (
                   <li key={r.title}>
                     <div>
-                      <strong>{r.title}</strong>
+                      {r.url ? (
+                        <a className="inline-link strong" href={r.url} target="_blank" rel="noreferrer">
+                          {r.title} <Arrow />
+                        </a>
+                      ) : (
+                        <strong>{r.title}</strong>
+                      )}
                       <span className="muted small">{r.detail}</span>
                     </div>
                     <span className="mono muted">{r.when}</span>
