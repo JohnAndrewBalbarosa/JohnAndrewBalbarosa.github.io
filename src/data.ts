@@ -143,7 +143,7 @@ export const recognition = [
   { title: 'Website Developer', detail: 'PyTorch Philippines — 125 of 181 commits to pytorchph.github.io', when: 'Sep 2026 — Present' },
   { title: 'Agora Voice First Hackathon', detail: 'Semi-finalist with GabayBigkas', when: 'Oct 2026' },
   { title: 'iTAMATHraw 2026 Quiz Bee', detail: '2nd Place (team JUSKOPOW) · FEU Institute of Technology', when: 'Jun 2026', url: 'https://www.facebook.com/share/1Ct58rhsN6/' },
-  { title: 'MATH COUNT 2024 (MTAP-TL)', detail: 'Finalist', when: '2024' },
+  { title: 'MATH COUNT 2024 (MTAP-TL)', detail: 'Finalist · representing FEU Institute of Technology', when: 'May 2024', url: 'https://www.facebook.com/share/p/1JNRyEbGQt/' },
 ];
 
 export const certifications = [
